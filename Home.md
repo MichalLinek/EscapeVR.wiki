@@ -11,3 +11,6 @@
 ![](https://github.com/MichalLinek/EscapeVR/blob/main/wiki/img4.png)
 ***
 ![](https://github.com/MichalLinek/EscapeVR/blob/main/wiki/img5.png)
+***
+
+![](https://github.com/MichalLinek/EscapeVR/blob/main/wiki/img6.png)
